@@ -1,6 +1,7 @@
 ## Sub-org
 Scikit-learn  
 ## Student Info
+Python is my favorite develop language and I am willing to make my own contributing to community. I majored in math in college and I am familiar with machine learning algorithms and their mathematical derivation.  
 * **Name:** Yizheng Zhao  
 * **Resume:** <https://s3.amazonaws.com/yizheng/resume.pdf>  
 * **Email:** yizhengz@andrew.cmu.edu  
