@@ -10,6 +10,8 @@ Scikit-learn
 * **Major:** Software Engineering
 * **Expected Graduation Date:** Dec 1027  
 * **Degree:** Master  
+## Code Sample
+<https://github.com/YizhengZHAO/code_sample>
 ## Project Info
 #### Proposal Title
 scikit-learn Improve online learning for linear models
